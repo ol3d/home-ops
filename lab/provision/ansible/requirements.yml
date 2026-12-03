@@ -18,7 +18,7 @@ collections:
     version: 0.30.2
 roles:
   - name: andrewrothstein.sops
-    version: v2.0.8
+    version: v2.0.9
   - name: buluma.hashicorp
     version: 26.10.9
   - name: buluma.git
