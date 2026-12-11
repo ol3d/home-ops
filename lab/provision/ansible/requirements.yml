@@ -11,7 +11,7 @@ collections:
   - name: cisco.ios
     version: 11.3.0
   - name: kubernetes.core
-    version: 6.3.0
+    version: 7.0.0
   - name: hifis.toolkit
     version: 7.0.1
   - name: prometheus.prometheus
